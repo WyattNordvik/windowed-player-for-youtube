@@ -1,0 +1,59 @@
+html[data-xel-windowed-page], html[data-xel-windowed-page] body {
+  overflow: hidden !important;
+}
+#movie_player[data-xel-windowed-player]:popover-open {
+  position: fixed !important;
+  inset: 0 !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+  display: block !important;
+  background: #000 !important;
+  color: #fff;
+}
+#movie_player[data-xel-windowed-player]::backdrop { background: #000; }
+#movie_player[data-xel-windowed-player]:popover-open .html5-video-container {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+#movie_player[data-xel-windowed-player]:popover-open video.html5-main-video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+#movie_player[data-xel-windowed-player]:popover-open .ytp-chrome-bottom {
+  left: 12px !important;
+  right: 12px !important;
+  bottom: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+}
+#movie_player [data-xel-windowed-button] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: top;
+}
+#movie_player [data-xel-windowed-button] svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}

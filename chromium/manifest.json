@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Windowed Player for YouTube",
+  "description": "Make the YouTube player fill the current tab without switching to system fullscreen.",
+  "version": "1.0.0",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "css": [
+        "player.css"
+      ],
+      "js": [
+        "player.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
