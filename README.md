@@ -15,7 +15,7 @@ An unpacked install normally survives restarts. Keep the folder in place; update
 
 ## Firefox (desktop)
 
-The `firefox/` folder contains the source for Firefox 140+. A standard permanent Firefox install requires a Mozilla-signed XPI. This repository does not distribute the unlisted signed XPI. To test the source temporarily, use `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on**, and select `firefox/manifest.json`.
+The `firefox/` folder contains the source for Firefox 140+. A standard permanent Firefox install requires a Mozilla-signed XPI. Download the **Mozilla-signed Firefox XPI** from [Releases](../../releases). In Firefox, go to `about:addons` → gear icon → **Install Add-on From File…** and select the XPI. Confirm **Add**, then refresh any already-open YouTube watch page. The signed install survives browser restarts. To test the source temporarily, use `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on**, and select `firefox/manifest.json`.
 
 ## Privacy
 
